@@ -1,0 +1,22 @@
+{
+  "corep_c01": {
+    "rules": [
+      {
+        "id": "C01_SUM_OWN_FUNDS",
+        "description": "Own funds total should be at least CET1 + Tier 2 (simplified check).",
+        "expression": "own_funds_total >= cet1_capital + tier2_capital"
+      },
+      {
+        "id": "C01_TIER1_GE_CET1",
+        "description": "Tier 1 capital should be greater than or equal to CET1 capital.",
+        "expression": "tier1_capital >= cet1_capital"
+      },
+      {
+        "id": "C01_POSITIVES",
+        "description": "Key amounts should be non-negative.",
+        "expression": "own_funds_total >= 0 and cet1_capital >= 0 and tier1_capital >= 0 and tier2_capital >= 0 and total_risk_exposure_amount >= 0 and overall_capital_requirement >= 0"
+      }
+    ]
+  }
+}
+

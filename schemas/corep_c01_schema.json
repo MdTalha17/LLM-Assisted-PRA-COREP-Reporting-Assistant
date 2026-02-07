@@ -1,0 +1,88 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Simplified COREP C01 Template Structured Output",
+  "description": "Structured representation of a very small subset of COREP C 01.00 fields for prototype purposes.",
+  "type": "object",
+  "properties": {
+    "reporting_date": {
+      "type": "string",
+      "description": "ISO date for the reporting reference period, e.g. 2025-12-31"
+    },
+    "entity_name": {
+      "type": "string",
+      "description": "Name of the reporting institution."
+    },
+    "own_funds_total": {
+      "type": "number",
+      "description": "Total regulatory own funds (simplified)."
+    },
+    "cet1_capital": {
+      "type": "number",
+      "description": "Common Equity Tier 1 capital amount."
+    },
+    "tier1_capital": {
+      "type": "number",
+      "description": "Tier 1 capital amount."
+    },
+    "tier2_capital": {
+      "type": "number",
+      "description": "Tier 2 capital amount."
+    },
+    "total_risk_exposure_amount": {
+      "type": "number",
+      "description": "Total risk exposure amount for the institution."
+    },
+    "overall_capital_requirement": {
+      "type": "number",
+      "description": "Overall minimum capital requirement (simplified)."
+    },
+    "justifications": {
+      "type": "array",
+      "description": "Per-field justifications referencing regulatory paragraphs or instructions.",
+      "items": {
+        "type": "object",
+        "properties": {
+          "field": {
+            "type": "string"
+          },
+          "reasoning": {
+            "type": "string"
+          },
+          "sources": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "corpus": {
+                  "type": "string",
+                  "enum": ["rulebook", "instructions"]
+                },
+                "chunk_id": {
+                  "type": "string"
+                },
+                "reference": {
+                  "type": "string",
+                  "description": "Human-readable reference, e.g. article, paragraph, template cell."
+                }
+              },
+              "required": ["corpus", "chunk_id"]
+            }
+          }
+        },
+        "required": ["field", "reasoning"]
+      }
+    }
+  },
+  "required": [
+    "reporting_date",
+    "entity_name",
+    "own_funds_total",
+    "cet1_capital",
+    "tier1_capital",
+    "tier2_capital",
+    "total_risk_exposure_amount",
+    "overall_capital_requirement"
+  ],
+  "additionalProperties": false
+}
+

@@ -1,0 +1,42 @@
+{
+  "template_id": "C01",
+  "description": "Simplified COREP C 01.00 template for prototype purposes only.",
+  "columns": ["field", "description", "amount"],
+  "rows": [
+    {
+      "row_id": "010",
+      "field": "own_funds_total",
+      "description": "Total own funds"
+    },
+    {
+      "row_id": "020",
+      "field": "cet1_capital",
+      "description": "Common Equity Tier 1 capital"
+    },
+    {
+      "row_id": "030",
+      "field": "cet1_instruments",
+      "description": "Capital instruments eligible as CET1"
+    },
+    {
+      "row_id": "040",
+      "field": "tier1_capital",
+      "description": "Tier 1 capital"
+    },
+    {
+      "row_id": "050",
+      "field": "tier2_capital",
+      "description": "Tier 2 capital"
+    },
+    {
+      "row_id": "060",
+      "field": "total_risk_exposure_amount",
+      "description": "Total risk exposure amount"
+    },
+    {
+      "row_id": "070",
+      "field": "overall_capital_requirement",
+      "description": "Overall capital requirement"
+    }
+  ]
+}
